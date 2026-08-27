@@ -24,14 +24,14 @@
 
 .tasks-header h2 {
   margin: 0;
-  color: #f8fafc;
+  color: var(--text-color);
   font-size: 2rem;
   font-weight: 700;
 }
 
 .tasks-header p {
   margin: 0.5rem 0 0;
-  color: #94a3b8;
+  color: var(--text-secondary);
   font-size: 0.9rem;
 }
 
@@ -45,7 +45,7 @@
 
 .add-task-btn {
   border: none;
-  background: #4f46e5;
+  background: var(--primary-color);
   color: white;
   padding: 12px 18px;
   border-radius: 10px;
@@ -75,7 +75,7 @@
 .task-count span {
   display: block;
   margin-top: 0.1rem;
-  color: #94a3b8;
+  color: var(--text-secondary);
   font-size: 0.65rem;
   font-weight: 500;
 }
@@ -154,7 +154,7 @@
 
 .task-content p {
   margin: 0.5rem 0 1rem;
-  color: #94a3b8;
+  color: var(--text-secondary);
   font-size: 0.85rem;
   line-height: 1.6;
 }

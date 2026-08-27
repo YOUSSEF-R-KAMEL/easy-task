@@ -1,6 +1,6 @@
 <div class="grid grid-cols-1 gap-6 lg:grid-cols-5">
   <!-- Users Sidebar -->
-    <app-sidebar />
+  <app-sidebar />
 
   <!-- Tasks -->
   <section
@@ -49,7 +49,7 @@
               <div class="task-footer">
                 <span class="due-date"> 📅 Due {{ task.dueDate }} </span>
 
-                <button class="details-btn">View Details</button>
+                <button class="details-btn" [routerLink]="['/tasks', task.id]">View Details</button>
               </div>
             </div>
           </article>

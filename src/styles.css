@@ -1,6 +1,7 @@
 /* You can add global styles to this file, and also import other style files */
 
 @import 'tailwindcss';
+
 * {
   box-sizing: border-box;
   /* margin: 0;
@@ -10,4 +11,37 @@
 body {
   color: #e1c3de;
   background-color: #000;
+}
+
+:root {
+  /* Main Colors */
+  --primary-color: #4f46e5;
+  --secondary-color: #0f172a;
+
+  /* Background */
+  --bg-color: #020617;
+  --surface-color: #0f172a;
+  --card-color: #1e293b;
+
+  /* Text */
+  --text-color: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  /* Border */
+  --border-color: #1e293b;
+
+  /* Status */
+  --success-color: #22c55e;
+  --warning-color: #f59e0b;
+  --danger-color: #ef4444;
+  --info-color: #3b82f6;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 18px;
+
+  /* Shadows */
+  --shadow-card: 0 20px 50px rgba(0, 0, 0, 0.2);
 }

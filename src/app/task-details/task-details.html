@@ -1,0 +1,97 @@
+<div class="details-page">
+  <!-- Header -->
+  <div class="details-header">
+    <div>
+      <span class="eyebrow">TASK DETAILS</span>
+
+      <h1>{{ task?.title }}</h1>
+
+      <p>View all information about this task.</p>
+    </div>
+
+    <button class="back-btn" routerLink="/tasks">← Back to Tasks</button>
+  </div>
+
+  @if (task) {
+    <!-- Main Content -->
+    <div class="details-grid">
+      <!-- Task Information -->
+      <section class="details-card main-card">
+        <div class="card-heading">
+          <div class="icon-box">✓</div>
+
+          <div>
+            <span class="card-label">TASK</span>
+            <h2>{{ task.title }}</h2>
+          </div>
+
+          <span class="status"> Pending </span>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="description">
+          <span class="field-label">Description</span>
+
+          <p>
+            {{ task.summary }}
+          </p>
+        </div>
+      </section>
+
+      <!-- Task Details -->
+      <section class="details-card">
+        <h3>Task Information</h3>
+
+        <div class="info-list">
+          <div class="info-item">
+            <span class="field-label"> Task ID </span>
+
+            <span class="info-value">
+              {{ task.id }}
+            </span>
+          </div>
+
+          <div class="info-item">
+            <span class="field-label"> Assigned To </span>
+
+            <span class="info-value">
+              {{ task.userId }}
+            </span>
+          </div>
+
+          <div class="info-item">
+            <span class="field-label"> Due Date </span>
+
+            <span class="info-value"> 📅 {{ task.dueDate }} </span>
+          </div>
+
+          <div class="info-item">
+            <span class="field-label"> Status </span>
+
+            <span class="status small"> Pending </span>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Actions -->
+    <div class="actions">
+      <button class="secondary-btn" routerLink="/tasks">Back</button>
+
+      <button class="primary-btn">Mark as Completed</button>
+    </div>
+
+  } @else {
+    <!-- Not Found -->
+    <div class="not-found">
+      <div class="not-found-icon">!</div>
+
+      <h2>Task Not Found</h2>
+
+      <p>The task you're looking for doesn't exist.</p>
+
+      <button class="primary-btn" routerLink="/tasks">Back to Tasks</button>
+    </div>
+  }
+</div>
