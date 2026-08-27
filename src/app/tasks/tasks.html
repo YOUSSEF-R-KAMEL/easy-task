@@ -1,0 +1,60 @@
+<div class="grid grid-cols-1 gap-6 lg:grid-cols-5">
+  <!-- Users Sidebar -->
+    <app-sidebar />
+
+  <!-- Tasks -->
+  <section
+    class="min-h-[500px] rounded-2xl border border-slate-800 bg-slate-900/50 p-5 shadow-xl lg:col-span-4"
+  >
+    <section class="tasks-container">
+      <!-- Header -->
+      <div class="tasks-header">
+        <div>
+          <span class="eyebrow">TASK MANAGEMENT</span>
+
+          <h2>{{ currentUser().name }}'s Tasks</h2>
+
+          <p>Here are the tasks assigned to {{ currentUser().name }}.</p>
+        </div>
+
+        <div class="tasks-actions">
+          <button class="add-task-btn" routerLink="/tasks/add-task">+ Add New Task</button>
+
+          <div class="task-count">
+            {{ userTasks().length }}
+            <span>Tasks</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tasks List -->
+      <div class="tasks-list">
+        @for (task of userTasks(); track task.id) {
+          <article class="task-card">
+            <div class="task-icon">✓</div>
+
+            <div class="task-content">
+              <div class="task-top">
+                <h3>
+                  {{ task.title }}
+                </h3>
+
+                <span class="task-status"> Pending </span>
+              </div>
+
+              <p>
+                {{ task.summary }}
+              </p>
+
+              <div class="task-footer">
+                <span class="due-date"> 📅 Due {{ task.dueDate }} </span>
+
+                <button class="details-btn">View Details</button>
+              </div>
+            </div>
+          </article>
+        }
+      </div>
+    </section>
+  </section>
+</div>

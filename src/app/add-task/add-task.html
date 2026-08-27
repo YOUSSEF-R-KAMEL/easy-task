@@ -1,0 +1,65 @@
+<div class="add-task-page">
+  <!-- Page Header -->
+  <div class="page-header">
+    <div>
+      <span class="eyebrow">TASK MANAGEMENT</span>
+
+      <h1>Create New Task</h1>
+
+      <p>Add a new task and assign it to a team member.</p>
+    </div>
+
+    <button type="button" class="back-btn" routerLink="/tasks">← Back to Tasks</button>
+  </div>
+
+  <!-- Form Card -->
+  <div class="form-card">
+    <form>
+      <!-- Task Title -->
+      <div class="form-group">
+        <label for="title"> Task Title </label>
+
+        <input id="title" type="text" placeholder="e.g. Build Login Page" />
+      </div>
+
+      <!-- Summary -->
+      <div class="form-group">
+        <label for="summary"> Task Summary </label>
+
+        <textarea id="summary" rows="5" placeholder="Describe what needs to be done..."></textarea>
+      </div>
+
+      <!-- Grid -->
+      <div class="form-grid">
+        <!-- Due Date -->
+        <div class="form-group">
+          <label for="dueDate"> Due Date </label>
+
+          <input id="dueDate" type="date" />
+        </div>
+
+        <!-- User -->
+        <div class="form-group">
+          <label for="user"> Assign To </label>
+
+          <select id="user">
+            <option value="">Select team member</option>
+            @for (user of users; track $index) {
+              <option [value]="user.id">{{ user.name }}</option>
+            }
+          </select>
+        </div>
+      </div>
+
+      <!-- Actions -->
+      <div class="form-actions">
+        <button type="button" class="cancel-btn" routerLink="/tasks">Cancel</button>
+
+        <button type="submit" class="submit-btn">
+          <span>＋</span>
+          Create Task
+        </button>
+      </div>
+    </form>
+  </div>
+</div>
