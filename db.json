@@ -1,0 +1,180 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Jasmine Washington",
+      "avatar": "user-1.jpg"
+    },
+    {
+      "id": "u2",
+      "name": "Emily Thompson",
+      "avatar": "user-2.jpg"
+    },
+    {
+      "id": "u3",
+      "name": "Marcus Johnson",
+      "avatar": "user-3.jpg"
+    },
+    {
+      "id": "u4",
+      "name": "David Miller",
+      "avatar": "user-4.jpg"
+    },
+    {
+      "id": "u5",
+      "name": "Priya Patel",
+      "avatar": "user-5.jpg"
+    },
+    {
+      "id": "u6",
+      "name": "Arjun Singh",
+      "avatar": "user-6.jpg"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t1",
+      "userId": "u1",
+      "title": "Complete Angular course",
+      "summary": "Finish the Angular course and practice the examples.",
+      "dueDate": "2026-09-20",
+      "status": "pending"
+    },
+    {
+      "id": "t2",
+      "userId": "u1",
+      "title": "Build Angular dashboard",
+      "summary": "Create a responsive dashboard using Angular components and Tailwind CSS.",
+      "dueDate": "2026-09-22",
+      "status": "pending"
+    },
+    {
+      "id": "t3",
+      "userId": "u1",
+      "title": "Review pull requests",
+      "summary": "Review the team's open pull requests and provide feedback.",
+      "dueDate": "2026-09-24",
+      "status": "completed"
+    },
+    {
+      "id": "t4",
+      "userId": "u2",
+      "title": "Design login page",
+      "summary": "Create the UI design for the application login and registration pages.",
+      "dueDate": "2026-09-21",
+      "status": "pending"
+    },
+    {
+      "id": "t5",
+      "userId": "u2",
+      "title": "Prepare project documentation",
+      "summary": "Write documentation explaining the project structure and setup instructions.",
+      "dueDate": "2026-09-25",
+      "status": "pending"
+    },
+    {
+      "id": "t6",
+      "userId": "u2",
+      "title": "Test authentication flow",
+      "summary": "Test login, logout, validation, and authentication error scenarios.",
+      "dueDate": "2026-09-19",
+      "status": "completed"
+    },
+    {
+      "id": "t7",
+      "userId": "u3",
+      "title": "Create API service",
+      "summary": "Implement the Angular service responsible for communicating with the backend API.",
+      "dueDate": "2026-09-23",
+      "status": "pending"
+    },
+    {
+      "id": "t8",
+      "userId": "u3",
+      "title": "Fix responsive layout",
+      "summary": "Improve the application layout for tablet and mobile screen sizes.",
+      "dueDate": "2026-09-26",
+      "status": "pending"
+    },
+    {
+      "id": "t9",
+      "userId": "u3",
+      "title": "Clean up components",
+      "summary": "Refactor reusable components and remove unnecessary code.",
+      "dueDate": "2026-09-18",
+      "status": "completed"
+    },
+    {
+      "id": "t10",
+      "userId": "u4",
+      "title": "Implement task filtering",
+      "summary": "Add filtering functionality to display tasks based on their current status.",
+      "dueDate": "2026-09-27",
+      "status": "pending"
+    },
+    {
+      "id": "t11",
+      "userId": "u4",
+      "title": "Improve error handling",
+      "summary": "Add proper error handling and user-friendly messages for failed API requests.",
+      "dueDate": "2026-09-29",
+      "status": "pending"
+    },
+    {
+      "id": "t12",
+      "userId": "u4",
+      "title": "Update application styles",
+      "summary": "Improve the visual consistency of buttons, cards, forms, and navigation elements.",
+      "dueDate": "2026-09-20",
+      "status": "completed"
+    },
+    {
+      "id": "t13",
+      "userId": "u5",
+      "title": "Build user profile page",
+      "summary": "Create a profile page showing the user's information and assigned tasks.",
+      "dueDate": "2026-09-28",
+      "status": "pending"
+    },
+    {
+      "id": "t14",
+      "userId": "u5",
+      "title": "Add task validation",
+      "summary": "Validate task title, summary, due date, and assigned team member before submission.",
+      "dueDate": "2026-09-30",
+      "status": "pending"
+    },
+    {
+      "id": "t15",
+      "userId": "u5",
+      "title": "Test task creation",
+      "summary": "Test creating tasks for different team members and verify the saved data.",
+      "dueDate": "2026-09-21",
+      "status": "completed"
+    },
+    {
+      "id": "t16",
+      "userId": "u6",
+      "title": "Optimize application performance",
+      "summary": "Review the application and improve unnecessary API requests and component rendering.",
+      "dueDate": "2026-10-01",
+      "status": "pending"
+    },
+    {
+      "id": "t17",
+      "userId": "u6",
+      "title": "Add loading states",
+      "summary": "Display loading indicators while users and tasks are being fetched from the API.",
+      "dueDate": "2026-10-03",
+      "status": "pending"
+    },
+    {
+      "id": "t18",
+      "userId": "u6",
+      "title": "Final project testing",
+      "summary": "Perform final testing of the application before the project release.",
+      "dueDate": "2026-10-05",
+      "status": "completed"
+    }
+  ]
+}

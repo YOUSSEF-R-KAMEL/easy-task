@@ -2,9 +2,11 @@
   <!-- Header -->
   <div class="details-header">
     <div>
-      <span class="eyebrow">TASK DETAILS</span>
+      <span class="eyebrow"> TASK DETAILS </span>
 
-      <h1>{{ task?.title }}</h1>
+      <h1>
+        {{ task?.title }}
+      </h1>
 
       <p>View all information about this task.</p>
     </div>
@@ -18,20 +20,27 @@
       <!-- Task Information -->
       <section class="details-card main-card">
         <div class="card-heading">
-          <div class="icon-box">✓</div>
-
-          <div>
-            <span class="card-label">TASK</span>
-            <h2>{{ task.title }}</h2>
+          <div class="icon-box">
+            {{ task.status === 'completed' ? '✓' : '○' }}
           </div>
 
-          <span class="status"> Pending </span>
+          <div>
+            <span class="card-label"> TASK </span>
+
+            <h2>
+              {{ task.title }}
+            </h2>
+          </div>
+
+          <span class="status" [class.completed]="task.status === 'completed'">
+            {{ task.status === 'completed' ? 'Completed' : 'Pending' }}
+          </span>
         </div>
 
         <div class="divider"></div>
 
         <div class="description">
-          <span class="field-label">Description</span>
+          <span class="field-label"> Description </span>
 
           <p>
             {{ task.summary }}
@@ -44,6 +53,7 @@
         <h3>Task Information</h3>
 
         <div class="info-list">
+          <!-- ID -->
           <div class="info-item">
             <span class="field-label"> Task ID </span>
 
@@ -52,24 +62,29 @@
             </span>
           </div>
 
+          <!-- Assigned User -->
           <div class="info-item">
             <span class="field-label"> Assigned To </span>
 
             <span class="info-value">
-              {{ task.userId }}
+              {{ user?.name || task.userId }}
             </span>
           </div>
 
+          <!-- Date -->
           <div class="info-item">
             <span class="field-label"> Due Date </span>
 
             <span class="info-value"> 📅 {{ task.dueDate }} </span>
           </div>
 
+          <!-- Status -->
           <div class="info-item">
             <span class="field-label"> Status </span>
 
-            <span class="status small"> Pending </span>
+            <span class="status small" [class.completed]="task.status === 'completed'">
+              {{ task.status === 'completed' ? 'Completed' : 'Pending' }}
+            </span>
           </div>
         </div>
       </section>
@@ -79,9 +94,15 @@
     <div class="actions">
       <button class="secondary-btn" routerLink="/tasks">Back</button>
 
-      <button class="primary-btn">Mark as Completed</button>
+      <button
+        class="primary-btn"
+        type="button"
+        (click)="markAsCompleted()"
+        [disabled]="task.status === 'completed'"
+      >
+        {{ task.status === 'completed' ? 'Completed' : 'Mark as Completed' }}
+      </button>
     </div>
-
   } @else {
     <!-- Not Found -->
     <div class="not-found">

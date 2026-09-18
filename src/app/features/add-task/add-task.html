@@ -1,0 +1,89 @@
+<div class="add-task-page">
+  <!-- Header -->
+  <div class="page-header">
+    <div>
+      <span class="eyebrow"> TASK MANAGEMENT </span>
+
+      <h1>Create New Task</h1>
+
+      <p>Add a new task and assign it to a team member.</p>
+    </div>
+
+    <button type="button" class="back-btn" routerLink="/tasks">← Back to Tasks</button>
+  </div>
+
+  <!-- Form -->
+  <div class="form-card">
+    <form [formGroup]="taskForm" (ngSubmit)="onAddTask()">
+      <!-- Title -->
+      <div class="form-group">
+        <label for="title"> Task Title </label>
+
+        <input id="title" type="text" placeholder="e.g. Build Login Page" formControlName="title" />
+
+        @if (taskForm.controls.title.touched && taskForm.controls.title.invalid) {
+          <small class="error"> Task title is required. </small>
+        }
+      </div>
+
+      <!-- Summary -->
+      <div class="form-group">
+        <label for="summary"> Task Summary </label>
+
+        <textarea
+          id="summary"
+          rows="5"
+          placeholder="Describe what needs to be done..."
+          formControlName="summary"
+        ></textarea>
+
+        @if (taskForm.controls.summary.touched && taskForm.controls.summary.invalid) {
+          <small class="error"> Task summary is required. </small>
+        }
+      </div>
+
+      <!-- Grid -->
+      <div class="form-grid">
+        <!-- Date -->
+        <div class="form-group">
+          <label for="dueDate"> Due Date </label>
+
+          <input id="dueDate" type="date" formControlName="dueDate" />
+
+          @if (taskForm.controls.dueDate.touched && taskForm.controls.dueDate.invalid) {
+            <small class="error"> Due date is required. </small>
+          }
+        </div>
+
+        <!-- User -->
+        <div class="form-group">
+          <label for="user"> Assign To </label>
+
+          <select id="user" formControlName="userId">
+            <option value="">Select team member</option>
+
+            @for (user of users; track user.id) {
+              <option [value]="user.id">
+                {{ user.name }}
+              </option>
+            }
+          </select>
+
+          @if (taskForm.controls.userId.touched && taskForm.controls.userId.invalid) {
+            <small class="error"> Please select a team member. </small>
+          }
+        </div>
+      </div>
+
+      <!-- Actions -->
+      <div class="form-actions">
+        <button type="button" class="cancel-btn" routerLink="/tasks">Cancel</button>
+
+        <button type="submit" class="submit-btn">
+          <span>＋</span>
+          Create Task
+        </button>
+      </div>
+    </form>
+  </div>
+</div>
